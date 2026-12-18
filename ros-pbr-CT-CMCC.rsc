@@ -3447,7 +3447,6 @@ add dst-address=103.192.212.0/22 action=lookup table=CMCC
 add dst-address=103.193.188.0/22 action=lookup table=CMCC
 add dst-address=103.193.192.0/22 action=lookup table=CMCC
 add dst-address=103.196.88.0/21 action=lookup table=CMCC
-add dst-address=103.198.60.0/22 action=lookup table=CMCC
 add dst-address=103.200.220.0/24 action=lookup table=CMCC
 add dst-address=103.200.222.0/23 action=lookup table=CMCC
 add dst-address=103.200.224.0/24 action=lookup table=CMCC
@@ -4202,15 +4201,7 @@ add dst-address=211.101.192.0/20 action=lookup table=CMCC
 add dst-address=211.101.240.0/22 action=lookup table=CMCC
 add dst-address=211.102.128.0/18 action=lookup table=CMCC
 add dst-address=211.103.128.0/17 action=lookup table=CMCC
-add dst-address=211.144.9.0/24 action=lookup table=CMCC
-add dst-address=211.144.10.0/24 action=lookup table=CMCC
-add dst-address=211.144.12.0/22 action=lookup table=CMCC
-add dst-address=211.144.16.0/22 action=lookup table=CMCC
-add dst-address=211.144.20.0/24 action=lookup table=CMCC
-add dst-address=211.144.22.0/24 action=lookup table=CMCC
-add dst-address=211.144.24.0/24 action=lookup table=CMCC
-add dst-address=211.144.27.0/24 action=lookup table=CMCC
-add dst-address=211.144.28.0/23 action=lookup table=CMCC
+add dst-address=211.144.0.0/19 action=lookup table=CMCC
 add dst-address=211.144.192.0/20 action=lookup table=CMCC
 add dst-address=211.144.224.0/19 action=lookup table=CMCC
 add dst-address=211.145.0.0/18 action=lookup table=CMCC
@@ -4362,10 +4353,11 @@ add dst-address=43.226.236.0/24 action=lookup table=CMCC
 add dst-address=43.228.116.0/22 action=lookup table=CMCC
 add dst-address=43.231.32.0/22 action=lookup table=CMCC
 add dst-address=43.239.172.0/22 action=lookup table=CMCC
+add dst-address=43.240.0.0/22 action=lookup table=CMCC
 add dst-address=43.240.72.0/22 action=lookup table=CMCC
 add dst-address=43.240.156.0/23 action=lookup table=CMCC
 add dst-address=43.241.16.0/23 action=lookup table=CMCC
-add dst-address=43.241.49.0/24 action=lookup table=CMCC
+add dst-address=43.241.48.0/23 action=lookup table=CMCC
 add dst-address=43.241.50.0/24 action=lookup table=CMCC
 add dst-address=43.243.12.0/22 action=lookup table=CMCC
 add dst-address=43.243.128.0/22 action=lookup table=CMCC
@@ -4435,8 +4427,7 @@ add dst-address=103.19.232.0/22 action=lookup table=CMCC
 add dst-address=103.20.112.0/22 action=lookup table=CMCC
 add dst-address=103.21.176.0/22 action=lookup table=CMCC
 add dst-address=103.35.104.0/22 action=lookup table=CMCC
-add dst-address=103.37.44.0/24 action=lookup table=CMCC
-add dst-address=103.37.47.0/24 action=lookup table=CMCC
+add dst-address=103.37.44.0/22 action=lookup table=CMCC
 add dst-address=103.37.72.0/24 action=lookup table=CMCC
 add dst-address=103.40.12.0/22 action=lookup table=CMCC
 add dst-address=103.40.192.0/23 action=lookup table=CMCC
@@ -4562,7 +4553,6 @@ add dst-address=124.250.120.0/23 action=lookup table=CMCC
 add dst-address=124.250.128.0/17 action=lookup table=CMCC
 add dst-address=124.251.0.0/19 action=lookup table=CMCC
 add dst-address=124.251.56.0/22 action=lookup table=CMCC
-add dst-address=124.251.126.0/23 action=lookup table=CMCC
 add dst-address=124.251.128.0/17 action=lookup table=CMCC
 add dst-address=125.254.128.0/19 action=lookup table=CMCC
 add dst-address=125.254.160.0/21 action=lookup table=CMCC
@@ -4691,7 +4681,6 @@ add dst-address=103.87.20.0/22 action=lookup table=CT
 add dst-address=103.115.120.0/22 action=lookup table=CT
 add dst-address=103.137.60.0/24 action=lookup table=CT
 add dst-address=103.165.110.0/23 action=lookup table=CT
-add dst-address=103.205.162.0/24 action=lookup table=CT
 add dst-address=103.226.80.0/22 action=lookup table=CT
 add dst-address=103.252.172.0/22 action=lookup table=CT
 add dst-address=110.64.0.0/15 action=lookup table=CT
