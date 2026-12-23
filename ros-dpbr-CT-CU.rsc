@@ -3091,6 +3091,8 @@ add list=dpbr-CU address=43.254.224.0/22
 add list=dpbr-CU address=43.255.84.0/22
 add list=dpbr-CU address=43.255.96.0/22
 add list=dpbr-CU address=43.255.200.0/21
+add list=dpbr-CU address=43.255.229.0/24
+add list=dpbr-CU address=43.255.230.0/23
 add list=dpbr-CU address=43.255.244.0/22
 add list=dpbr-CU address=45.113.24.0/21
 add list=dpbr-CU address=45.113.200.0/22
@@ -3525,6 +3527,7 @@ add list=dpbr-CU address=103.238.188.0/22
 add list=dpbr-CU address=103.239.68.0/22
 add list=dpbr-CU address=103.239.152.0/22
 add list=dpbr-CU address=103.239.192.0/22
+add list=dpbr-CU address=103.239.204.0/23
 add list=dpbr-CU address=103.239.224.0/22
 add list=dpbr-CU address=103.239.244.0/22
 add list=dpbr-CU address=103.240.36.0/22
@@ -8027,6 +8030,7 @@ add list=dpbr-CU address=140.143.0.0/16
 add list=dpbr-CU address=140.179.0.0/16
 add list=dpbr-CU address=140.205.0.0/16
 add list=dpbr-CU address=140.210.0.0/16
+add list=dpbr-CU address=141.11.210.0/24
 add list=dpbr-CU address=141.11.219.0/24
 add list=dpbr-CU address=141.229.14.0/23
 add list=dpbr-CU address=141.229.20.0/23
@@ -8432,6 +8436,7 @@ add list=dpbr-CU address=175.176.156.0/22
 add list=dpbr-CU address=175.176.176.0/22
 add list=dpbr-CU address=175.178.0.0/16
 add list=dpbr-CU address=176.126.105.0/24
+add list=dpbr-CU address=177.177.88.0/24
 add list=dpbr-CU address=178.219.5.0/24
 add list=dpbr-CU address=178.248.72.0/24
 add list=dpbr-CU address=180.76.0.0/14
