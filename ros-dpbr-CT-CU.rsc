@@ -5496,6 +5496,8 @@ add list=dpbr-CU address=43.255.232.0/22
 add list=dpbr-CU address=44.30.120.0/24
 add list=dpbr-CU address=44.30.131.0/24
 add list=dpbr-CU address=44.30.149.0/24
+add list=dpbr-CU address=44.30.152.0/24
+add list=dpbr-CU address=44.30.164.0/24
 add list=dpbr-CU address=44.30.171.0/24
 add list=dpbr-CU address=44.30.180.0/24
 add list=dpbr-CU address=44.30.226.0/24
@@ -8091,7 +8093,6 @@ add list=dpbr-CU address=140.143.0.0/16
 add list=dpbr-CU address=140.179.0.0/16
 add list=dpbr-CU address=140.205.0.0/16
 add list=dpbr-CU address=140.210.0.0/16
-add list=dpbr-CU address=141.11.210.0/24
 add list=dpbr-CU address=141.11.219.0/24
 add list=dpbr-CU address=141.229.14.0/23
 add list=dpbr-CU address=141.229.20.0/23
