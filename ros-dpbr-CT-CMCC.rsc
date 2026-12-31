@@ -5055,7 +5055,6 @@ add list=dpbr-CT address=1.12.0.0/14
 add list=dpbr-CT address=1.88.0.0/13
 add list=dpbr-CT address=1.116.0.0/14
 add list=dpbr-CT address=2.58.86.0/24
-add list=dpbr-CT address=2.59.182.0/24
 add list=dpbr-CT address=8.25.82.0/24
 add list=dpbr-CT address=8.45.52.0/24
 add list=dpbr-CT address=8.45.176.0/24
@@ -8495,7 +8494,6 @@ add list=dpbr-CT address=175.158.96.0/22
 add list=dpbr-CT address=175.176.156.0/22
 add list=dpbr-CT address=175.176.176.0/22
 add list=dpbr-CT address=175.178.0.0/16
-add list=dpbr-CT address=176.126.105.0/24
 add list=dpbr-CT address=177.177.88.0/24
 add list=dpbr-CT address=178.214.210.0/24
 add list=dpbr-CT address=178.219.5.0/24
